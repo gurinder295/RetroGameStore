@@ -2,11 +2,8 @@
 {
     public class Category
     {
+        public int Id { get; set; }
 
-        public int Id { get; set;
-        [Required]
-
-        public required string Name { get; set; }
-   
+        public string Name { get; set; } = string.Empty;
     }
 }
